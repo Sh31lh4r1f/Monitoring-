@@ -1,0 +1,11 @@
+# secrets & data -- KOKHONO commit korbe na
+secret.key
+.env
+users.txt
+ip_list.txt
+net_logs.csv
+# python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
